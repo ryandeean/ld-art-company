@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LD Art Company | Original art by young West London artists</title>
+<meta name="description" content="LD Art Company represents young artists from West London. Browse and buy original artwork directly from the next generation of local talent.">
+<meta property="og:title" content="LD Art Company">
+<meta property="og:description" content="Original art by young West London artists.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#gallery">Skip to gallery</a>
+<div id="sample-banner" class="banner" hidden>Preview site: the artworks and artists shown are samples, and nothing is for sale yet.</div>
+
+<header class="site-header">
+  <a class="logo" href="#top" aria-label="LD Art Company home"><span class="logo-mark">LD</span><span class="logo-text">Art Company</span></a>
+  <nav aria-label="Main">
+    <a href="#gallery">Gallery</a>
+    <a href="#artists">Artists</a>
+    <a href="#about">About</a>
+    <a href="#submit">For artists</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="eyebrow">West London · Young artists · Original work</p>
+    <h1>Art from the <em>next</em> generation of West London.</h1>
+    <p class="lede">LD Art Company represents young local artists and brings their work to people who want something original on their wall. Every piece is one of a kind, and every sale supports the artist who made it.</p>
+    <a class="btn" href="#gallery">Browse the gallery</a>
+  </section>
+
+  <section id="gallery" class="section">
+    <div class="section-head">
+      <h2>Gallery</h2>
+      <div class="filters" id="filters" role="group" aria-label="Filter artworks by artist"></div>
+    </div>
+    <div class="grid" id="grid" aria-live="polite"></div>
+  </section>
+
+  <section id="artists" class="section alt">
+    <div class="section-head"><h2>Artists</h2></div>
+    <div class="artists" id="artist-list"></div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="section-head"><h2>About</h2></div>
+    <div class="about">
+      <p class="big">LD Art Company was founded by Leonardo Dean to give young West London artists a place to be seen, and a fair way to sell their work.</p>
+      <div>
+        <p>Talented young artists often have nowhere to show what they make. We photograph, present and sell their work online, handle the payment side, and make sure the artist is paid fairly for every piece.</p>
+        <ul class="steps">
+          <li><strong>Original work only.</strong> Each piece is made by the artist named beside it.</li>
+          <li><strong>Secure checkout.</strong> Payments are taken by card through Stripe.</li>
+          <li><strong>Artists come first.</strong> The artist keeps the copyright and the majority of every sale.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="submit" class="section accent">
+    <h2>Are you a young artist in West London?</h2>
+    <p>We are looking for painters, illustrators, printmakers and photographers to represent. If you are under 18, you will need a parent or guardian to sign up with you.</p>
+    <a class="btn btn-light" id="submit-link" href="#">Get in touch</a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div><span class="logo-mark">LD</span> Art Company · West London</div>
+  <nav aria-label="Footer">
+    <a href="legal.html#terms">Terms of sale</a>
+    <a href="legal.html#returns">Delivery and returns</a>
+    <a href="legal.html#privacy">Privacy</a>
+    <a id="contact-link" href="#" hidden>Contact</a>
+    <a id="instagram-link" href="#" hidden rel="noopener">Instagram</a>
+  </nav>
+  <div class="small">© <span id="year"></span> LD Art Company</div>
+</footer>
+
+<dialog id="detail" aria-labelledby="d-title">
+  <button class="close" id="d-close" aria-label="Close">×</button>
+  <div class="detail">
+    <div class="detail-img"><img id="d-img" alt=""></div>
+    <div class="detail-info">
+      <p class="eyebrow" id="d-artist"></p>
+      <h3 id="d-title"></h3>
+      <p id="d-meta" class="meta"></p>
+      <p id="d-desc"></p>
+      <p class="price" id="d-price"></p>
+      <a class="btn" id="d-buy" href="#" rel="noopener">Buy now</a>
+      <p class="small" id="d-note"></p>
+    </div>
+  </div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>

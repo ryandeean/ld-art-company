@@ -1,0 +1,105 @@
+{
+  "sampleContent": true,
+  "contactEmail": "",
+  "instagram": "",
+  "artists": [
+    {
+      "id": "sample-artist-1",
+      "name": "Sample Artist One",
+      "area": "Ealing",
+      "bio": "Placeholder biography. Replace with two or three sentences about the artist: where they are from, what they make and what drives their work."
+    },
+    {
+      "id": "sample-artist-2",
+      "name": "Sample Artist Two",
+      "area": "Hammersmith",
+      "bio": "Placeholder biography. Replace with two or three sentences about the artist: where they are from, what they make and what drives their work."
+    },
+    {
+      "id": "sample-artist-3",
+      "name": "Sample Artist Three",
+      "area": "Park Royal",
+      "bio": "Placeholder biography. Replace with two or three sentences about the artist: where they are from, what they make and what drives their work."
+    }
+  ],
+  "artworks": [
+    {
+      "id": "sample-1",
+      "title": "Sample Work No. 1",
+      "artist": "sample-artist-1",
+      "medium": "Acrylic on canvas",
+      "size": "40 x 50 cm",
+      "year": 2026,
+      "price": 120,
+      "image": "assets/art/sample-1.svg",
+      "description": "Placeholder description. A sentence or two from the artist about this piece.",
+      "buyUrl": "",
+      "sold": false
+    },
+    {
+      "id": "sample-2",
+      "title": "Sample Work No. 2",
+      "artist": "sample-artist-2",
+      "medium": "Oil on board",
+      "size": "50 x 40 cm",
+      "year": 2026,
+      "price": 180,
+      "image": "assets/art/sample-2.svg",
+      "description": "Placeholder description. A sentence or two from the artist about this piece.",
+      "buyUrl": "",
+      "sold": false
+    },
+    {
+      "id": "sample-3",
+      "title": "Sample Work No. 3",
+      "artist": "sample-artist-3",
+      "medium": "Screen print",
+      "size": "30 x 30 cm",
+      "year": 2025,
+      "price": 45,
+      "image": "assets/art/sample-3.svg",
+      "description": "Placeholder description. A sentence or two from the artist about this piece.",
+      "buyUrl": "",
+      "sold": true
+    },
+    {
+      "id": "sample-4",
+      "title": "Sample Work No. 4",
+      "artist": "sample-artist-1",
+      "medium": "Acrylic on canvas",
+      "size": "40 x 50 cm",
+      "year": 2026,
+      "price": 150,
+      "image": "assets/art/sample-4.svg",
+      "description": "Placeholder description. A sentence or two from the artist about this piece.",
+      "buyUrl": "",
+      "sold": false
+    },
+    {
+      "id": "sample-5",
+      "title": "Sample Work No. 5",
+      "artist": "sample-artist-2",
+      "medium": "Mixed media on paper",
+      "size": "30 x 30 cm",
+      "year": 2026,
+      "price": 60,
+      "image": "assets/art/sample-5.svg",
+      "description": "Placeholder description. A sentence or two from the artist about this piece.",
+      "buyUrl": "",
+      "sold": false
+    },
+    {
+      "id": "sample-6",
+      "title": "Sample Work No. 6",
+      "artist": "sample-artist-3",
+      "medium": "Screen print",
+      "size": "50 x 40 cm",
+      "year": 2025,
+      "price": 55,
+      "image": "assets/art/sample-6.svg",
+      "description": "Placeholder description. A sentence or two from the artist about this piece.",
+      "buyUrl": "",
+      "sold": false
+    }
+  ]
+}
