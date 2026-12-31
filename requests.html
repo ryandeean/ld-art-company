@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request an artwork | LD Art Company</title>
+<meta name="description" content="Tell us what you would like made. Upload reference photos, choose a style, and a young West London artist will create an original piece for you.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html" aria-label="LD Art Company home"><span class="logo-mark">LD</span><span class="logo-text">Art Company</span></a>
+  <nav aria-label="Main">
+    <a href="index.html#gallery">Gallery</a>
+    <a href="artists.html">Our artists</a>
+    <a href="requests.html" aria-current="page">Requests</a>
+    <a href="index.html#about">About</a>
+  </nav>
+</header>
+
+<main class="request-page">
+  <section class="request-intro">
+    <p class="eyebrow">Commission an original</p>
+    <h1>Ask an artist to make it <em>for you</em>.</h1>
+    <p class="lede">A pet, a place, a person, a feeling. Show us what you have in mind and one of our artists will turn it into an original piece.</p>
+    <ol class="how">
+      <li><strong>Send your request.</strong> Upload reference photos and describe the style you want.</li>
+      <li><strong>We review it.</strong> Every request is checked by our team before it reaches an artist.</li>
+      <li><strong>Artists respond.</strong> We email you with an artist, a price and a timescale. You only pay if you are happy to go ahead.</li>
+    </ol>
+  </section>
+
+  <section class="request-form-wrap" aria-labelledby="form-title">
+    <h2 id="form-title">Your request</h2>
+    <p id="form-off" class="note" hidden>Requests are opening soon. The form is not switched on yet.</p>
+
+    <form id="request-form" novalidate>
+      <div class="field">
+        <label for="f-name">Your name</label>
+        <input id="f-name" name="name" type="text" autocomplete="name" maxlength="120" required>
+      </div>
+      <div class="field">
+        <label for="f-email">Email</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" maxlength="200" required>
+        <p class="hint">We reply here. We do not share it with artists.</p>
+      </div>
+      <div class="field">
+        <label for="f-desc">What would you like made?</label>
+        <textarea id="f-desc" name="description" rows="5" maxlength="4000" required></textarea>
+        <p class="hint">The subject, the mood, where it will hang, any colours to include or avoid.</p>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="f-style">Style</label>
+          <select id="f-style" name="style">
+            <option value="">Not sure, open to ideas</option>
+            <option>Realistic</option>
+            <option>Abstract</option>
+            <option>Illustration or cartoon</option>
+            <option>Pop art</option>
+            <option>Watercolour</option>
+            <option>Pencil or charcoal sketch</option>
+            <option>Street art or graffiti</option>
+            <option>Digital</option>
+            <option>Other (describe above)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-artist">Preferred artist</label>
+          <select id="f-artist" name="preferred_artist">
+            <option value="">No preference</option>
+          </select>
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="f-size">Rough size <span class="opt">(optional)</span></label>
+          <input id="f-size" name="size" type="text" maxlength="120" placeholder="e.g. A3, or 40 x 50 cm">
+        </div>
+        <div class="field">
+          <label for="f-budget">Budget <span class="opt">(optional)</span></label>
+          <select id="f-budget" name="budget">
+            <option value="">Not sure yet</option>
+            <option>Under £50</option>
+            <option>£50 to £100</option>
+            <option>£100 to £200</option>
+            <option>Over £200</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="f-photos">Reference photos <span class="opt">(optional, up to 4)</span></label>
+        <input id="f-photos" name="photos" type="file" accept="image/jpeg,image/png,image/webp" multiple aria-describedby="photo-hint">
+        <p class="hint" id="photo-hint">JPG, PNG or WebP, up to 5 MB each. Only upload photos you own or have permission to use.</p>
+        <ul id="photo-list" class="photo-list"></ul>
+      </div>
+      <div class="field hp" aria-hidden="true">
+        <label for="f-website">Leave this empty</label>
+        <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <div class="field check">
+        <input id="f-consent" name="consent" type="checkbox" required>
+        <label for="f-consent">I am 18 or over, and I agree to LD Art Company storing this request so it can be reviewed and passed to an artist. See our <a href="legal.html#privacy">privacy notice</a>.</label>
+      </div>
+      <p id="form-error" class="form-error" role="alert" hidden></p>
+      <button class="btn" id="f-submit" type="submit">Send request</button>
+      <p class="small">Sending a request is free and does not commit you to buying.</p>
+    </form>
+
+    <div id="form-done" class="done" tabindex="-1" hidden>
+      <h3>Request sent.</h3>
+      <p>Thank you. We will review it and email you once an artist has responded.</p>
+      <a class="btn" href="index.html#gallery">Back to the gallery</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div><span class="logo-mark">LD</span> Art Company · West London</div>
+  <nav aria-label="Footer">
+    <a href="legal.html#terms">Terms of sale</a>
+    <a href="legal.html#returns">Delivery and returns</a>
+    <a href="legal.html#privacy">Privacy</a>
+  </nav>
+</footer>
+<script src="requests.js"></script>
+</body>
+</html>

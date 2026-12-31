@@ -2,24 +2,37 @@
   "sampleContent": true,
   "contactEmail": "",
   "instagram": "",
+  "supabase": { "url": "", "anonKey": "" },
+  "categories": {
+    "paint": "Paint",
+    "pencil": "Pencil and drawing",
+    "print": "Print",
+    "photography": "Photography",
+    "digital": "Digital",
+    "sculpture": "Sculpture",
+    "mixed": "Mixed media"
+  },
   "artists": [
     {
       "id": "sample-artist-1",
       "name": "Sample Artist One",
       "area": "Ealing",
-      "bio": "Placeholder biography. Replace with two or three sentences about the artist: where they are from, what they make and what drives their work."
+      "bio": "Placeholder biography. Replace with two or three sentences about the artist: where they are from, what they make and what drives their work.",
+      "achievements": []
     },
     {
       "id": "sample-artist-2",
       "name": "Sample Artist Two",
       "area": "Hammersmith",
-      "bio": "Placeholder biography. Replace with two or three sentences about the artist: where they are from, what they make and what drives their work."
+      "bio": "Placeholder biography. Replace with two or three sentences about the artist: where they are from, what they make and what drives their work.",
+      "achievements": []
     },
     {
       "id": "sample-artist-3",
       "name": "Sample Artist Three",
       "area": "Park Royal",
-      "bio": "Placeholder biography. Replace with two or three sentences about the artist: where they are from, what they make and what drives their work."
+      "bio": "Placeholder biography. Replace with two or three sentences about the artist: where they are from, what they make and what drives their work.",
+      "achievements": []
     }
   ],
   "artworks": [
@@ -28,6 +41,7 @@
       "title": "Sample Work No. 1",
       "artist": "sample-artist-1",
       "medium": "Acrylic on canvas",
+      "category": "paint",
       "size": "40 x 50 cm",
       "year": 2026,
       "price": 120,
@@ -41,6 +55,7 @@
       "title": "Sample Work No. 2",
       "artist": "sample-artist-2",
       "medium": "Oil on board",
+      "category": "paint",
       "size": "50 x 40 cm",
       "year": 2026,
       "price": 180,
@@ -54,6 +69,7 @@
       "title": "Sample Work No. 3",
       "artist": "sample-artist-3",
       "medium": "Screen print",
+      "category": "print",
       "size": "30 x 30 cm",
       "year": 2025,
       "price": 45,
@@ -67,6 +83,7 @@
       "title": "Sample Work No. 4",
       "artist": "sample-artist-1",
       "medium": "Acrylic on canvas",
+      "category": "paint",
       "size": "40 x 50 cm",
       "year": 2026,
       "price": 150,
@@ -79,7 +96,8 @@
       "id": "sample-5",
       "title": "Sample Work No. 5",
       "artist": "sample-artist-2",
-      "medium": "Mixed media on paper",
+      "medium": "Pencil on paper",
+      "category": "pencil",
       "size": "30 x 30 cm",
       "year": 2026,
       "price": 60,
@@ -93,6 +111,7 @@
       "title": "Sample Work No. 6",
       "artist": "sample-artist-3",
       "medium": "Screen print",
+      "category": "print",
       "size": "50 x 40 cm",
       "year": 2025,
       "price": 55,

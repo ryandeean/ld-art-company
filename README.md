@@ -8,12 +8,22 @@ It is a plain static site (HTML, CSS and a little JavaScript) with no build step
 
 Everything shown in the gallery comes from `data/site.json`.
 
-- **Add an artist**: add an entry to `artists` with a unique `id`, `name`, `area` and `bio`.
-- **Add an artwork**: put the photo in `assets/art/`, then add an entry to `artworks` with the `title`, the artist's `id`, `medium`, `size`, `year`, `price` (in pounds) and `image` path.
+- **Add an artist**: add an entry to `artists` with a unique `id`, `name`, `area`, `bio` and `achievements` (see the note at the top of `artists.js`). Only list prizes and scholarships the artist really holds.
+- **Add an artwork**: put the photo in `assets/art/`, then add an entry to `artworks` with the `title`, the artist's `id`, `medium`, `category` (one of the keys in `categories`, used for the art form filter), `size`, `year`, `price` (in pounds) and `image` path.
 - **Take payment**: create a Stripe Payment Link for the piece (limit it to one sale) and paste it into that artwork's `buyUrl`.
 - **Mark as sold**: set `"sold": true`.
 - **Contact details**: set `contactEmail` and `instagram` at the top of the file.
 - **Go live**: set `"sampleContent": false` to remove the preview banner once real artworks are in.
+
+## Requests form
+
+`requests.html` sends commission requests and reference photos to Supabase.
+
+1. Create a free Supabase project.
+2. In the SQL Editor, run `supabase/schema.sql`.
+3. Put the project URL and the public (anon or publishable) key in `supabase` in `data/site.json`. Never put the secret or service role key in this repository.
+
+Requests appear in the Supabase Table Editor under `requests`, and photos under Storage in `request-photos`. Until the key is set, the form shows "opening soon".
 
 ## Before taking orders
 

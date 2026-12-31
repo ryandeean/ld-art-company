@@ -40,12 +40,21 @@
     $('instagram-link').href = insta;
   }
 
-  // Gallery
-  let filter = 'all';
+  // Gallery, filtered by art form and by artist
+  const params = new URLSearchParams(location.search);
+  const state = {
+    category: 'all',
+    artist: artists[params.get('artist')] ? params.get('artist') : 'all',
+  };
+  const categories = site.categories || {};
   const grid = $('grid');
   function renderGrid() {
     grid.replaceChildren();
-    const works = site.artworks.filter((w) => filter === 'all' || w.artist === filter);
+    const works = site.artworks.filter(
+      (w) =>
+        (state.category === 'all' || w.category === state.category) &&
+        (state.artist === 'all' || w.artist === state.artist)
+    );
     for (const w of works) {
       const artist = artists[w.artist] || { name: 'Unknown artist' };
       const card = el('button', 'card' + (w.sold ? ' is-sold' : ''));
@@ -59,32 +68,44 @@
       if (w.sold) frame.append(el('span', 'tag', 'Sold'));
       const info = el('div', 'card-info');
       const left = el('div');
-      left.append(el('div', 'card-title', w.title), el('div', 'card-artist', artist.name));
+      left.append(el('div', 'card-title', w.title), el('div', 'card-artist', artist.name + ' · ' + w.medium));
       info.append(left, el('div', 'card-price', w.sold ? 'Sold' : gbp(w.price)));
       card.append(frame, info);
       card.addEventListener('click', () => openDetail(w));
       grid.append(card);
     }
-    if (!works.length) grid.append(el('p', 'meta', 'No artworks to show yet.'));
+    if (!works.length) grid.append(el('p', 'meta', 'No artworks match those filters yet.'));
   }
 
-  const filters = $('filters');
-  function renderFilters() {
-    filters.replaceChildren();
-    const opts = [{ id: 'all', name: 'All' }].concat(
-      site.artists.filter((a) => site.artworks.some((w) => w.artist === a.id))
-    );
+  function chipRow(label, key, opts) {
+    const row = el('div', 'filter-row');
+    row.setAttribute('role', 'group');
+    row.setAttribute('aria-label', 'Filter by ' + label.toLowerCase());
+    row.append(el('span', 'filter-label', label));
     for (const o of opts) {
       const b = el('button', 'chip', o.name);
       b.type = 'button';
-      b.setAttribute('aria-pressed', String(filter === o.id));
+      b.setAttribute('aria-pressed', String(state[key] === o.id));
       b.addEventListener('click', () => {
-        filter = o.id;
+        state[key] = o.id;
         renderFilters();
         renderGrid();
       });
-      filters.append(b);
+      row.append(b);
     }
+    return row;
+  }
+  const filters = $('filters');
+  function renderFilters() {
+    const all = [{ id: 'all', name: 'All' }];
+    const cats = Object.keys(categories)
+      .filter((c) => site.artworks.some((w) => w.category === c))
+      .map((c) => ({ id: c, name: categories[c] }));
+    const people = site.artists.filter((a) => site.artworks.some((w) => w.artist === a.id));
+    filters.replaceChildren(
+      chipRow('Art form', 'category', all.concat(cats)),
+      chipRow('Artist', 'artist', all.concat(people))
+    );
   }
 
   // Artists
@@ -97,7 +118,8 @@
       const b = el('button', 'link', 'View ' + count + (count === 1 ? ' work' : ' works'));
       b.type = 'button';
       b.addEventListener('click', () => {
-        filter = a.id;
+        state.artist = a.id;
+        state.category = 'all';
         renderFilters();
         renderGrid();
         $('gallery').scrollIntoView();
