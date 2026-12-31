@@ -2,7 +2,7 @@
   "sampleContent": true,
   "contactEmail": "",
   "instagram": "",
-  "supabase": { "url": "", "anonKey": "" },
+  "supabase": { "url": "https://ccpkklaymwswznhyjsrs.supabase.co", "anonKey": "sb_publishable_X8p1FrO5-uQCjXaCGMbuRQ_d8ApkB7M" },
   "categories": {
     "paint": "Paint",
     "pencil": "Pencil and drawing",
