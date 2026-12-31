@@ -108,7 +108,7 @@
           id,
           name,
           email,
-          description,
+          description: description + '\n\nAI preview: ' + ($('f-ai').checked ? 'yes' : 'no, do not use AI'),
           style: data.get('style') || null,
           size: String(data.get('size')).trim() || null,
           budget: data.get('budget') || null,

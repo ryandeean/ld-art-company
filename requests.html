@@ -27,8 +27,8 @@
     <p class="lede">A pet, a place, a person, a feeling. Show us what you have in mind and one of our artists will turn it into an original piece.</p>
     <ol class="how">
       <li><strong>Send your request.</strong> Upload reference photos and describe the style you want.</li>
-      <li><strong>We review it.</strong> Every request is checked by our team before it reaches an artist.</li>
-      <li><strong>Artists respond.</strong> We email you with an artist, a price and a timescale. You only pay if you are happy to go ahead.</li>
+      <li><strong>See a preview.</strong> We email you an AI mock-up of the idea, so you can say yes or ask for changes before anyone picks up a brush.</li>
+      <li><strong>An artist makes it by hand.</strong> We send you a price and a timescale. The finished piece is hand-made, so it will look similar to the preview, not identical.</li>
     </ol>
   </section>
 
@@ -48,7 +48,7 @@
       </div>
       <div class="field">
         <label for="f-desc">What would you like made?</label>
-        <textarea id="f-desc" name="description" rows="5" maxlength="4000" required></textarea>
+        <textarea id="f-desc" name="description" rows="5" maxlength="3900" required></textarea>
         <p class="hint">The subject, the mood, where it will hang, any colours to include or avoid.</p>
       </div>
       <div class="field-row">
@@ -105,6 +105,10 @@
       <div class="field hp" aria-hidden="true">
         <label for="f-website">Leave this empty</label>
         <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <div class="field check">
+        <input id="f-ai" name="ai_preview" type="checkbox" checked>
+        <label for="f-ai">Send me an AI preview first. I am happy for my description and photos to be put into an AI image tool to make it.</label>
       </div>
       <div class="field check">
         <input id="f-consent" name="consent" type="checkbox" required>

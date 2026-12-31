@@ -258,3 +258,5 @@ dialog::backdrop { background: rgba(0, 0, 0, .8); }
 .badges li.scholarship::before { color: var(--cyan); }
 @media (prefers-reduced-motion: reduce) { .ticker-track { animation: none; } .gift, .card:hover .frame, .btn-pop:hover { transition: none; transform: none; } }
 main { overflow-x: clip; }
+.how li:nth-child(3)::before { background: var(--yellow); }
+.check + .check { margin-top: -.4rem; }
