@@ -8,7 +8,8 @@
 <meta property="og:title" content="LD Art Company">
 <meta property="og:description" content="Original art by young West London artists.">
 <meta property="og:type" content="website">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<meta name="theme-color" content="#0a0a0f">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -16,7 +17,7 @@
 <div id="sample-banner" class="banner" hidden>Preview site: the artworks and artists shown are samples, and nothing is for sale yet.</div>
 
 <header class="site-header">
-  <a class="logo" href="#top" aria-label="LD Art Company home"><span class="logo-mark">LD</span><span class="logo-text">Art Company</span></a>
+  <a class="logo" href="#top" aria-label="LD Art Company home"><img class="logo-mark" src="assets/ld-mark.jpg" alt="" width="44" height="44"><span class="logo-text">Art Company</span></a>
   <nav aria-label="Main">
     <a href="#gallery">Gallery</a>
     <a href="artists.html">Our artists</a>
@@ -28,10 +29,35 @@
 
 <main id="top">
   <section class="hero">
-    <p class="eyebrow">West London · Young artists · Original work</p>
-    <h1>Art from the <em>next</em> generation of West London.</h1>
-    <p class="lede">LD Art Company represents young local artists and brings their work to people who want something original on their wall. Every piece is one of a kind, and every sale supports the artist who made it.</p>
-    <a class="btn" href="#gallery">Browse the gallery</a>
+    <div class="hero-text">
+      <p class="eyebrow">Original art · Made by young artists · West London</p>
+      <h1>Give them something <em>nobody else</em> has.</h1>
+      <p class="lede">One-of-a-kind art by award-winning young artists from West London. Pick a piece from the gallery, or get a custom portrait of their pet, their favourite place or their favourite person.</p>
+      <div class="btn-row">
+        <a class="btn btn-pop" href="#gallery">Shop the gallery</a>
+        <a class="btn btn-ghost" href="requests.html">Request a custom piece</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img src="assets/ld-logo.jpg" width="1400" height="788" alt="The LD logo in thick white, pink, orange, blue and yellow paint on a black canvas">
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Original art</span><span>Made by young artists</span><span>West London</span><span>Custom portraits</span><span>The present nobody else will give</span>
+      <span>Original art</span><span>Made by young artists</span><span>West London</span><span>Custom portraits</span><span>The present nobody else will give</span>
+    </div>
+  </div>
+
+  <section class="section gifts">
+    <div class="section-head"><h2>Need a <em>present</em>?</h2></div>
+    <div class="gift-grid">
+      <a class="gift g1" href="requests.html"><span class="gift-kicker">Custom</span><h3>Their pet, painted</h3><p>Send a photo of their dog, cat or hamster and an artist turns it into original art.</p><span class="gift-go">Request one →</span></a>
+      <a class="gift g2" href="requests.html"><span class="gift-kicker">Custom</span><h3>Their favourite place</h3><p>The park, the pitch, the holiday spot. Drawn or painted the way they remember it.</p><span class="gift-go">Request one →</span></a>
+      <a class="gift g3" href="requests.html"><span class="gift-kicker">Custom</span><h3>A portrait</h3><p>A mate, a sibling, a grandparent. In pencil, paint or whatever style you like.</p><span class="gift-go">Request one →</span></a>
+      <a class="gift g4" href="#gallery"><span class="gift-kicker">Ready now</span><h3>Straight from the gallery</h3><p>Finished originals you can buy today. Once a piece is gone, it is gone.</p><span class="gift-go">Shop the gallery →</span></a>
+    </div>
   </section>
 
   <section id="gallery" class="section">
@@ -70,7 +96,7 @@
 </main>
 
 <footer class="site-footer">
-  <div><span class="logo-mark">LD</span> Art Company · West London</div>
+  <div class="foot-brand"><img class="logo-mark" src="assets/ld-mark.jpg" alt="LD" width="44" height="44"> Art Company · West London</div>
   <nav aria-label="Footer">
     <a href="legal.html#terms">Terms of sale</a>
     <a href="legal.html#returns">Delivery and returns</a>

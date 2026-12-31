@@ -5,12 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Request an artwork | LD Art Company</title>
 <meta name="description" content="Tell us what you would like made. Upload reference photos, choose a style, and a young West London artist will create an original piece for you.">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<meta name="theme-color" content="#0a0a0f">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="site-header">
-  <a class="logo" href="index.html" aria-label="LD Art Company home"><span class="logo-mark">LD</span><span class="logo-text">Art Company</span></a>
+  <a class="logo" href="index.html" aria-label="LD Art Company home"><img class="logo-mark" src="assets/ld-mark.jpg" alt="" width="44" height="44"><span class="logo-text">Art Company</span></a>
   <nav aria-label="Main">
     <a href="index.html#gallery">Gallery</a>
     <a href="artists.html">Our artists</a>
@@ -75,8 +76,14 @@
       </div>
       <div class="field-row">
         <div class="field">
-          <label for="f-size">Rough size <span class="opt">(optional)</span></label>
-          <input id="f-size" name="size" type="text" maxlength="120" placeholder="e.g. A3, or 40 x 50 cm">
+          <label for="f-size">Size <span class="opt">(optional)</span></label>
+          <select id="f-size" name="size">
+            <option value="">Not sure yet</option>
+            <option>A5 (15 x 21 cm)</option>
+            <option>A4 (21 x 30 cm)</option>
+            <option>A3 (30 x 42 cm)</option>
+            <option>Bigger than A3</option>
+          </select>
         </div>
         <div class="field">
           <label for="f-budget">Budget <span class="opt">(optional)</span></label>
@@ -117,7 +124,7 @@
 </main>
 
 <footer class="site-footer">
-  <div><span class="logo-mark">LD</span> Art Company · West London</div>
+  <div class="foot-brand"><img class="logo-mark" src="assets/ld-mark.jpg" alt="LD" width="44" height="44"> Art Company · West London</div>
   <nav aria-label="Footer">
     <a href="legal.html#terms">Terms of sale</a>
     <a href="legal.html#returns">Delivery and returns</a>
