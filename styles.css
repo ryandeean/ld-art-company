@@ -155,3 +155,12 @@ nav a[aria-current="page"] { border-color: var(--ink); }
 .badges li.placeholder { color: var(--muted); font-style: italic; }
 .badges li.placeholder::before { content: "·"; color: var(--muted); }
 a.link { display: inline-block; }
+
+/* Founder page */
+.founder { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 2.5rem 5rem; padding: clamp(2.5rem, 7vw, 5.5rem) var(--pad); align-items: center; max-width: 76rem; }
+.founder-photo { margin: 0; background: #fff; padding: .9rem .9rem 0; box-shadow: 0 1px 0 var(--line), 0 20px 40px -24px rgba(20, 19, 15, .55); max-width: 24rem; transform: rotate(-1.5deg); }
+.founder-photo img { width: 100%; height: auto; }
+.founder-photo figcaption { font-size: .82rem; color: var(--muted); padding: .8rem 0; text-align: center; }
+.founder-text h1 { font-size: clamp(2.8rem, 8vw, 5.5rem); }
+.founder-text p { max-width: 36rem; }
+.founder-text .lede { margin: 1.5rem 0; }
